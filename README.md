@@ -1,4 +1,4 @@
-### E aí!
+### Opa!
 
 Sou o Matheus, estudante de Análise e Desenvolvimento de Sistemas em Brasília (DF). Trabalho com processos de TI e integrações, e passo boa parte do meu tempo livre construindo sistemas web e configurando meu próprio servidor em casa.
 
